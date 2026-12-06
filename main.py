@@ -1,8 +1,5 @@
 """
 Cugtas, Jairo Vincent M.
-Latoga, Dianne R.
-Soriano, Marriane Audrey F.
-main.py
 CS3 SA4
 06/12/26
 """
