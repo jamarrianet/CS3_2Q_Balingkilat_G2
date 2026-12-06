@@ -12,6 +12,7 @@ class Playlist:
             if song.title.lower() == title.lower():
                 return song
         return None
+        #this js returns a single song so ye
 
     def getAll(self):
         return self.songs
@@ -25,3 +26,10 @@ class Playlist:
 
     def count(self):
         return len(self.songs)
+    
+    def getByArtist(self, artist):
+        return [song for song in self.songs if song.artist.lower() == artist.lower()]
+        #this returns a list so youll need a for loop to print
+
+    def clear(self):
+        self.songs.clear
