@@ -32,4 +32,4 @@ class Playlist:
         #this returns a list so youll need a for loop to print
 
     def clear(self):
-        self.songs.clear
+        self.songs.clear()
